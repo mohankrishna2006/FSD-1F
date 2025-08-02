@@ -1,0 +1,14 @@
+var personName = "john";
+var age = 25;
+var isStudent = true;
+var notSure = 4;
+notSure = "may be a string";
+notSure = false;
+var numbers = [1, 2, 3, 4, 5];
+var strings = ["hello", "world"];
+console.log(personName);
+console.log(age);
+console.log(isStudent);
+console.log(notSure);
+console.log(numbers);
+console.log(strings);
